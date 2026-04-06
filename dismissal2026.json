@@ -1,0 +1,2843 @@
+{
+  "rosters": {
+    "purple": [
+      {
+        "id": "be5f66ee-f54f-43d5-8ad7-badb11fa71fc",
+        "grade": 1,
+        "cls": "A",
+        "number": 13,
+        "jp": "朝浦 真都",
+        "en": "Manato ASAURA",
+        "scheduledCrossOut": [
+          "wed"
+        ],
+        "permanentNote": "水(Wed): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "ece7230f-ebfb-43fa-826d-37ba720ccf8a",
+        "grade": 1,
+        "cls": "A",
+        "number": 5,
+        "jp": "古山 靖",
+        "en": "Joe KOYAMA",
+        "scheduledCrossOut": [
+          "thu"
+        ],
+        "permanentNote": "木(Thu): 自家用車 / Private Car",
+        "homeTeam": null
+      },
+      {
+        "id": "a9491d09-65c3-4f86-918a-fe8db5410ef5",
+        "grade": 1,
+        "cls": "A",
+        "number": 14,
+        "jp": "永井 芽彩",
+        "en": "Mei NAGAI",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "434a8c2d-04c5-4e55-b37f-e49efe9b1813",
+        "grade": 1,
+        "cls": "A",
+        "number": 27,
+        "jp": "松本 泰良",
+        "en": "Tyler MATSUMOTO",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "deeb2c69-d9e3-4fb8-a8e3-fbbd19aadc96",
+        "grade": 1,
+        "cls": "A",
+        "number": 17,
+        "jp": "森延 寧々",
+        "en": "Nene MORINOBU",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): 徒歩 / Walk\n火(Tue): 徒歩 / Walk\n木(Thu): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "cde63dd1-1495-4eb1-851a-037de6001136",
+        "grade": 1,
+        "cls": "B",
+        "number": 20,
+        "jp": "太田 麗咲",
+        "en": "Reisa OTA",
+        "scheduledCrossOut": [
+          "thu"
+        ],
+        "permanentNote": "木(Thu): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "006dd918-e336-4c8e-ba03-b878b6db17e5",
+        "grade": 1,
+        "cls": "B",
+        "number": 29,
+        "jp": "粕山 結依子",
+        "en": "Yueko KASUYAMA",
+        "scheduledCrossOut": [
+          "thu"
+        ],
+        "permanentNote": "木(Thu): 徒歩 / Walk",
+        "homeTeam": null
+      },
+      {
+        "id": "898e630e-a973-47b2-8ae5-451819aa6f77",
+        "grade": 1,
+        "cls": "B",
+        "number": 13,
+        "jp": "加藤 愛菜",
+        "en": "Mana KATO",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n岡山 / Okayama Stn.",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "61c614fb-9277-421f-a647-a498b259f9dc",
+        "grade": 1,
+        "cls": "B",
+        "number": 12,
+        "jp": "児玉 心雪",
+        "en": "Koyuki KODAMA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "fb805a05-fe11-4510-a240-9d5e328f7076",
+        "grade": 1,
+        "cls": "B",
+        "number": 27,
+        "jp": "玉城 空夏",
+        "en": "Sorana TAMASHIRO",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "63bc6370-80ea-4b3d-9102-39f4130238e9",
+        "grade": 1,
+        "cls": "B",
+        "number": 1,
+        "jp": "前原 愛綾",
+        "en": "Aayah MAEHARA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "a2fd9b51-9eea-4f48-b71d-b95faa877918",
+        "grade": 1,
+        "cls": "B",
+        "number": 21,
+        "jp": "松尾 凌玖",
+        "en": "Riku MATSUO",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "607fd762-aa12-4954-9bf9-935e8d8aef70",
+        "grade": 1,
+        "cls": "B",
+        "number": 24,
+        "jp": "森田 律希",
+        "en": "Ritsuki MORITA",
+        "scheduledCrossOut": [
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "水(Wed): 自家用車 / Private Car\n金(Fri): 自家用車 / Private Car",
+        "homeTeam": null
+      },
+      {
+        "id": "b8b1f50a-534e-4efd-8ad7-8ef7fab88fee",
+        "grade": 2,
+        "cls": "A",
+        "number": 2,
+        "jp": "井上 明璃",
+        "en": "Akari  Inoue",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "663d9281-c21a-49b4-ad9e-5e7d324b6ac6",
+        "grade": 2,
+        "cls": "B",
+        "number": 13,
+        "jp": "榎本 学敏",
+        "en": "Manato  Enomoto",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n火(Tue): 自家用車 / Private Car\n水(Wed): 自家用車 / Private Car\n木(Thu): 自家用車 / Private Car\n金(Fri): 自家用車 / Private Car",
+        "homeTeam": null
+      },
+      {
+        "id": "28ac48aa-4dc7-4900-962a-1a55ab8bf520",
+        "grade": 2,
+        "cls": "A",
+        "number": 17,
+        "jp": "清水 羚可",
+        "en": "Reika  Shimizu",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): 自家用車 / Private Car\n金(Fri): 自家用車 / Private Car\nスクールバス水・金不可火曜日アフター？ / School bus unavailable Wed/Fri, Tuesday After School?",
+        "homeTeam": null
+      },
+      {
+        "id": "93c9e32e-9794-463a-8492-7572a227cf70",
+        "grade": 2,
+        "cls": "B",
+        "number": 12,
+        "jp": "高島 凜",
+        "en": "Lin  Takashima",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n火(Tue): 自家用車 / Private Car\n水(Wed): 自家用車 / Private Car\n木(Thu): 自家用車 / Private Car\n金(Fri): 自家用車 / Private Car",
+        "homeTeam": null
+      },
+      {
+        "id": "e9cff66e-5546-4721-b658-c5be1e9b3e5b",
+        "grade": 2,
+        "cls": "B",
+        "number": 14,
+        "jp": "竹原 茉李",
+        "en": "Maryhanafiah  Takehara",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n火(Tue): 自家用車 / Private Car\n木(Thu): 自家用車 / Private Car\n金(Fri): 自家用車 / Private Car",
+        "homeTeam": null
+      },
+      {
+        "id": "060a656a-ab21-40b0-a08d-ac694c10468a",
+        "grade": 2,
+        "cls": "B",
+        "number": 4,
+        "jp": "堀川 文香",
+        "en": "Fumika  Horikawa",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "a6af1c28-c473-4a0b-a614-4c47c146882d",
+        "grade": 2,
+        "cls": "B",
+        "number": 21,
+        "jp": "牧原 さくら",
+        "en": "Sakura  Makihara",
+        "scheduledCrossOut": [
+          "tue",
+          "thu"
+        ],
+        "permanentNote": "火(Tue): 自家用車 / Private Car\n木(Thu): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "9277472f-8aa3-498b-953d-23dce8143648",
+        "grade": 2,
+        "cls": "A",
+        "number": 21,
+        "jp": "森末 早紀",
+        "en": "Saki  morisue",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "19006c2c-5ac7-450f-ab96-ebf6b99ad736",
+        "grade": 2,
+        "cls": "B",
+        "number": 29,
+        "jp": "吉村 櫂吾",
+        "en": "Tougo  Yoshimura",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n火(Tue): 自家用車 / Private Car\n水(Wed): 自家用車 / Private Car\n駅迎え / Station pickup",
+        "homeTeam": null
+      },
+      {
+        "id": "aa7c7ab6-ece1-4940-9952-3e93cb4fd609",
+        "grade": 2,
+        "cls": "B",
+        "number": 28,
+        "jp": "平中 太智",
+        "en": "Taichi Hiranaka",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "1e5ded86-0c6d-480d-8835-10c9cf46b215",
+        "grade": 2,
+        "cls": "A",
+        "number": 11,
+        "jp": "井上 仁翔",
+        "en": "Jinto  Inoue",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "1315f8f8-aefd-4116-9c15-ccf11a2c10c5",
+        "grade": 2,
+        "cls": "A",
+        "number": 10,
+        "jp": "大庭 彩葉",
+        "en": "Iroha  Oba",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "5f152657-97bc-49eb-806d-85c0da952869",
+        "grade": 2,
+        "cls": "A",
+        "number": 9,
+        "jp": "宗田 初奏",
+        "en": "Ichika  Souta",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "ff2ac98a-89aa-45df-a09e-8d6a5d495018",
+        "grade": 2,
+        "cls": "A",
+        "number": 15,
+        "jp": "竹原 麻矢",
+        "en": "Mayahanafiah  Takehara",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n火(Tue): 自家用車 / Private Car\n木(Thu): 自家用車 / Private Car\n金(Fri): 自家用車 / Private Car",
+        "homeTeam": null
+      },
+      {
+        "id": "0b13ca29-b586-4451-a4ff-1bf0bdeeec74",
+        "grade": 2,
+        "cls": "B",
+        "number": 18,
+        "jp": "田坂 七未",
+        "en": "Nanami  Tasaka",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "263bcd9d-580d-429a-a3e4-23d4c94a1c51",
+        "grade": 2,
+        "cls": "A",
+        "number": 8,
+        "jp": "筒井 遥大",
+        "en": "Haruto  Tsutsui",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "7694fbed-46b4-4f07-bf29-24bb51961d84",
+        "grade": 2,
+        "cls": "B",
+        "number": 26,
+        "jp": "中塚 粋",
+        "en": "Sui  Nakatsuka",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "847cc2cd-7f48-469a-a9ec-37e08177c722",
+        "grade": 2,
+        "cls": "B",
+        "number": 25,
+        "jp": "久富 進ノ介",
+        "en": "Shinnosuke  Hisatomi",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "cdb4b2ec-d86d-489f-854e-57d59d9bf25c",
+        "grade": 2,
+        "cls": "A",
+        "number": 26,
+        "jp": "久永 涼葉",
+        "en": "Suzuha  Hisanaga",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "43f04160-6822-4cd9-a027-ddadb13c24e2",
+        "grade": 2,
+        "cls": "A",
+        "number": 1,
+        "jp": "福家 愛理",
+        "en": "Airi Fuke",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "ed3ec5f9-30a0-43d4-8e05-b12b56dc8ef2",
+        "grade": 2,
+        "cls": "B",
+        "number": 23,
+        "jp": "三苫 更",
+        "en": "Sara  Mitoma",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "7bd90dae-658d-4c3a-b3a8-9381aa609bdb",
+        "grade": 3,
+        "cls": "B",
+        "number": 11,
+        "jp": "岡部 宗虎",
+        "en": "Munetora OKABE",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "6275f602-8069-449d-bb34-61c91516093f",
+        "grade": 3,
+        "cls": "B",
+        "number": 23,
+        "jp": "北村 大和",
+        "en": "Yamato KITAMURA",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): 自家用車 / Private Car\n水(Wed): 自家用車 / Private Car\n木(Thu): 自家用車 / Private Car\n金(Fri): 自家用車 / Private Car",
+        "homeTeam": null
+      },
+      {
+        "id": "36832f0e-cf8c-4cfa-8e6b-fa1a865fd7a6",
+        "grade": 3,
+        "cls": "B",
+        "number": 17,
+        "jp": "中田 隆斗",
+        "en": "Ryuto NAKADA",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 電車(山陽本線倉敷) / Train (Sanyo Line - Kurashiki)\n火(Tue): その他(ISOEなど) / Others (ISOE, etc.)\n水(Wed): その他(ISOEなど) / Others (ISOE, etc.)\n金(Fri): アフタースクール / After School\n倉敷 火・水：ISOE / Kurashiki / Tue・Wed: ISOE",
+        "homeTeam": "red"
+      },
+      {
+        "id": "253ee671-76a1-42eb-b9e7-a171438b3418",
+        "grade": 3,
+        "cls": "A",
+        "number": 11,
+        "jp": "太田 莉々菜",
+        "en": "Lilina OTA",
+        "scheduledCrossOut": [
+          "thu"
+        ],
+        "permanentNote": "木(Thu): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "4e010c62-0334-47ec-b0d2-4c5f2682e754",
+        "grade": 3,
+        "cls": "B",
+        "number": 19,
+        "jp": "竹内 志織",
+        "en": "Shiori TAKEUCHI",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "6321dca3-ca68-49a1-90dd-4741b12aec21",
+        "grade": 3,
+        "cls": "B",
+        "number": 25,
+        "jp": "中村 友飛",
+        "en": "Yuhi NAKAMURA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      }
+    ],
+    "yellow": [
+      {
+        "id": "e728b30d-34c5-4d5d-8b46-86401d4ab9f1",
+        "grade": 1,
+        "cls": "A",
+        "number": 22,
+        "jp": "浅野 稜太",
+        "en": "Ryota Asano",
+        "scheduledCrossOut": [],
+        "permanentNote": "大元 / Omoto Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "9685e270-bf58-4bd1-8941-e624baa40293",
+        "grade": 1,
+        "cls": "A",
+        "number": 2,
+        "jp": "遠藤 智明",
+        "en": "Chihiro ENDO",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "aa79e04a-59c7-4632-a250-5d6f9709cf8b",
+        "grade": 1,
+        "cls": "A",
+        "number": 9,
+        "jp": "大塚 敬介",
+        "en": "Keisuke OTSUKA",
+        "scheduledCrossOut": [
+          "mon",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): 自家用車 / Private Car\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "64102ff5-fd07-4a04-b85a-33954f9c85dd",
+        "grade": 1,
+        "cls": "A",
+        "number": 15,
+        "jp": "岡田 澪",
+        "en": "Mio OKADA",
+        "scheduledCrossOut": [],
+        "permanentNote": "茶屋町（瀬戸大橋線乗り換え） / Chayamachi Stn. (Seto-Ohashi Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "7bed129b-1b40-4e81-b49a-cb7b92e4876d",
+        "grade": 1,
+        "cls": "A",
+        "number": 12,
+        "jp": "茅沼 熊一",
+        "en": "Kumaichi KAYANUMA",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n金(Fri): アフタースクール / After School\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "3caf1ab8-3f75-4809-a864-8b393df30fed",
+        "grade": 1,
+        "cls": "A",
+        "number": 1,
+        "jp": "川上 碧",
+        "en": "Aoi KAWANOUE",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "da3043f9-ced8-4208-bb1f-8da64a8b8e34",
+        "grade": 1,
+        "cls": "A",
+        "number": 29,
+        "jp": "窪田 結月",
+        "en": "Yutsuki KUBOTA",
+        "scheduledCrossOut": [
+          "mon",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n木(Thu): 自家用車 / Private Car\n登校：庭瀬下校：岡山 / Morning: Niwase / Afternoon: Okayama",
+        "homeTeam": null
+      },
+      {
+        "id": "fd7f8e2e-9913-4ca4-8071-21e77ae6ba11",
+        "grade": 1,
+        "cls": "A",
+        "number": 28,
+        "jp": "小西 梅加",
+        "en": "Umeka KONISHI",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): 自家用車 / Private Car\n水(Wed): 自家用車 / Private Car\n木(Thu): 自家用車 / Private Car\n金(Fri): 自家用車 / Private Car\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "dec5b9cf-b76e-4de3-ab27-2dd6d092e317",
+        "grade": 1,
+        "cls": "A",
+        "number": 8,
+        "jp": "杉本 寛太朗",
+        "en": "Kantaro SUGIMOTO",
+        "scheduledCrossOut": [],
+        "permanentNote": "岡山からバス / Bus from Okayama",
+        "homeTeam": null
+      },
+      {
+        "id": "67058503-e5a7-465c-ae50-83ae1474dcbd",
+        "grade": 1,
+        "cls": "A",
+        "number": 3,
+        "jp": "鳥塚 瑛翔",
+        "en": "Eito TORIZUKA",
+        "scheduledCrossOut": [
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "ade8237a-6e88-4218-8b4a-12168ab88755",
+        "grade": 1,
+        "cls": "B",
+        "number": 13,
+        "jp": "加藤 愛菜",
+        "en": "Mana KATO",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n金(Fri): スクールバス / School Bus\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "a096d079-cfc3-4bb3-8610-6cd4e44c6f37",
+        "grade": 1,
+        "cls": "B",
+        "number": 4,
+        "jp": "佐藤 旭",
+        "en": "Asahi SATO",
+        "scheduledCrossOut": [],
+        "permanentNote": "岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "f647b797-4455-4037-9503-6b956806391d",
+        "grade": 1,
+        "cls": "B",
+        "number": 2,
+        "jp": "髙山 愛莉",
+        "en": "Airi TAKAYAMA",
+        "scheduledCrossOut": [
+          "fri"
+        ],
+        "permanentNote": "金(Fri): 電車(山陽本線倉敷) / Train (Sanyo Line - Kurashiki)\n月～木：茶屋町 金：北長瀬 / Mon–Thu: Chayamachi / Fri: Kita-Nagase",
+        "homeTeam": null
+      },
+      {
+        "id": "cc0ffd42-30e6-4143-a94e-717203e11a58",
+        "grade": 1,
+        "cls": "B",
+        "number": 14,
+        "jp": "山城 愛翔",
+        "en": "Manato YAMASHIRO",
+        "scheduledCrossOut": [],
+        "permanentNote": "備前一宮（桃太郎線乗り換え） / Bizen-Ichinomiya Stn. (Momotaro Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "f19c5abd-b887-488b-9f4f-22b7bea89f84",
+        "grade": 1,
+        "cls": "B",
+        "number": 31,
+        "jp": "山中 佑莉",
+        "en": "Yuri YAMANAKA",
+        "scheduledCrossOut": [],
+        "permanentNote": "岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "a34d1283-f70c-4c8f-bce4-68fe1430e113",
+        "grade": 2,
+        "cls": "A",
+        "number": 12,
+        "jp": "岩崎 幹大",
+        "en": "Kanta  Iwasaki",
+        "scheduledCrossOut": [
+          "mon",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n水(Wed): 自家用車 / Private Car\n金(Fri): 自家用車 / Private Car\n岡山 / Okayama Stn.",
+        "homeTeam": "orange"
+      },
+      {
+        "id": "f7b4d375-79f0-4ff8-8956-5844278f3af4",
+        "grade": 2,
+        "cls": "B",
+        "number": 6,
+        "jp": "卜部 陽香",
+        "en": "Haruka  Urabe",
+        "scheduledCrossOut": [],
+        "permanentNote": "大元（瀬戸大橋線乗り換え） / Omoto Stn. (Seto-Ohashi Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "03abc352-380f-4a4e-96d9-072f69dfaa9a",
+        "grade": 2,
+        "cls": "A",
+        "number": 16,
+        "jp": "笠井 望愛",
+        "en": "Noa  Kasai",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n備中箕島（瀬戸大橋線乗り換え） / Bicchu-Minoshima Stn. (Seto-Ohashi Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "ccd4d1eb-697d-4ba5-8e2a-b72df812a671",
+        "grade": 2,
+        "cls": "A",
+        "number": 3,
+        "jp": "黒住 彩莉",
+        "en": "Akari  Kurozumi",
+        "scheduledCrossOut": [
+          "tue"
+        ],
+        "permanentNote": "火(Tue): その他(ISOEなど) / Others (ISOE, etc.)\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "bacaec48-34e8-4835-a5b8-9ec47cd8c521",
+        "grade": 2,
+        "cls": "B",
+        "number": 3,
+        "jp": "小林 永茉",
+        "en": "Ema  Kobayashi",
+        "scheduledCrossOut": [
+          "thu"
+        ],
+        "permanentNote": "木(Thu): 自家用車 / Private Car\n岡山からバス / Bus from Okayama",
+        "homeTeam": null
+      },
+      {
+        "id": "770cf4e7-b690-4bb9-8d82-55c416b9414c",
+        "grade": 2,
+        "cls": "A",
+        "number": 27,
+        "jp": "近藤 紬",
+        "en": "Tsumugi  Kondo",
+        "scheduledCrossOut": [
+          "tue",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School\n法界院（津山線乗り換え） / Hokaiin Stn. (Tsuyama Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "f6df576e-829c-4220-96ab-97c647b05b1a",
+        "grade": 2,
+        "cls": "B",
+        "number": 15,
+        "jp": "笹嶋 慶博",
+        "en": "Michihiro  Sasajima",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "aa2233b8-73b5-411b-8fa6-536de685a95c",
+        "grade": 2,
+        "cls": "A",
+        "number": 29,
+        "jp": "チア 結菜ベル",
+        "en": "Yunabelle  Chia",
+        "scheduledCrossOut": [],
+        "permanentNote": "備前一宮（桃太郎線乗り換え） / Bizen-Ichinomiya Stn. (Momotaro Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "7356dcd4-2190-4772-b6e9-c034e32f7d72",
+        "grade": 2,
+        "cls": "A",
+        "number": 28,
+        "jp": "孟 鷹志",
+        "en": "YINGZHI  MENG",
+        "scheduledCrossOut": [],
+        "permanentNote": "岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "c74f1fe5-b53e-456a-89b5-074f8c47cade",
+        "grade": 2,
+        "cls": "B",
+        "number": 27,
+        "jp": "田所 翠十",
+        "en": "Suito  Tadokoro",
+        "scheduledCrossOut": [
+          "wed"
+        ],
+        "permanentNote": "水(Wed): 自家用車 / Private Car\n岡山 木：登校時のみ木見 / Okayama / Thu: Kimi Stn. (morning only)",
+        "homeTeam": null
+      },
+      {
+        "id": "2a603bc9-c2e4-4c68-a3ca-6b3549bf22cd",
+        "grade": 2,
+        "cls": "B",
+        "number": 17,
+        "jp": "廣田 実桜",
+        "en": "Mio  Hirota",
+        "scheduledCrossOut": [],
+        "permanentNote": "早島（瀬戸大橋線乗り換え） / Hayashima Stn. (Seto-Ohashi Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "9b3eb389-e297-4eaf-8ebb-541ca6a29851",
+        "grade": 2,
+        "cls": "B",
+        "number": 10,
+        "jp": "的場 琴",
+        "en": "Koto  Matoba",
+        "scheduledCrossOut": [
+          "wed"
+        ],
+        "permanentNote": "水(Wed): 自家用車 / Private Car\n月・火：大元（瀬戸大橋線乗り換え）\n木・金：岡山 / Mon/Tue: Omoto (Seto-Ohashi Line transfer) / Thu/Fri: Okayama",
+        "homeTeam": null
+      },
+      {
+        "id": "36833cd8-88d2-4f3c-8d39-866195eb51bc",
+        "grade": 2,
+        "cls": "B",
+        "number": 7,
+        "jp": "宮内 宏弥",
+        "en": "Hiroya Miyauchi",
+        "scheduledCrossOut": [],
+        "permanentNote": "大元（瀬戸大橋線乗り換え） / Omoto Stn. (Seto-Ohashi Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "d9c336cb-6f87-4794-8d5e-202da7ea2cae",
+        "grade": 2,
+        "cls": "A",
+        "number": 25,
+        "jp": "宮崎 竣也",
+        "en": "Shunya  Miyazaki",
+        "scheduledCrossOut": [],
+        "permanentNote": "讃岐府中（瀬戸大橋線乗り換え） / Sanuki-Fuchu Stn. (Seto-Ohashi Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "31f73fb7-ba57-478f-8a02-65cbbd863f5e",
+        "grade": 2,
+        "cls": "A",
+        "number": 18,
+        "jp": "横田 羚乃",
+        "en": "Reno  Yokota",
+        "scheduledCrossOut": [],
+        "permanentNote": "岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "0f982fde-f762-4357-a510-1cdefc84b64e",
+        "grade": 3,
+        "cls": "B",
+        "number": 6,
+        "jp": "大澤 心咲",
+        "en": "Kokomi OSAWA",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "76ed8337-468a-423d-823b-2e296e5a0574",
+        "grade": 3,
+        "cls": "A",
+        "number": 8,
+        "jp": "日下 純一郎",
+        "en": "Junichiro KUSAKA",
+        "scheduledCrossOut": [],
+        "permanentNote": "岡山 タクシーを利用することもある / Okayama / May also use taxi",
+        "homeTeam": null
+      },
+      {
+        "id": "e448d07a-8691-4e19-ab2d-e91d7ee4d913",
+        "grade": 3,
+        "cls": "A",
+        "number": 6,
+        "jp": "櫻田 悠馬",
+        "en": "Haruma SAKURADA",
+        "scheduledCrossOut": [],
+        "permanentNote": "茶屋町（瀬戸大橋線乗り換え） / Chayamachi Stn. (Seto-Ohashi Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "e7212801-b60a-4fdd-85e0-9aba02bb94a6",
+        "grade": 3,
+        "cls": "B",
+        "number": 12,
+        "jp": "藤田 奈那",
+        "en": "Nana FUJITA",
+        "scheduledCrossOut": [],
+        "permanentNote": "妹尾（瀬戸大橋線乗り換え） / Senoo Stn. (Seto-Ohashi Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "7bee2497-e43f-4af1-93f1-4417e896ac6e",
+        "grade": 3,
+        "cls": "B",
+        "number": 5,
+        "jp": "井口 楓乃",
+        "en": "Kano INOKUCHI",
+        "scheduledCrossOut": [
+          "wed",
+          "thu"
+        ],
+        "permanentNote": "水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n法界院（津山線乗り換え） / Hokaiin Stn. (Tsuyama Line transfer)",
+        "homeTeam": null
+      },
+      {
+        "id": "41369bb7-acdb-4908-8e62-2813dc5be8c5",
+        "grade": 3,
+        "cls": "A",
+        "number": 29,
+        "jp": "大野 由翔",
+        "en": "Yuito ONO",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n岡山駅迎え / Okayama Station pickup",
+        "homeTeam": null
+      },
+      {
+        "id": "23a1024e-94fe-45c1-bbbf-eb75a51e4eb0",
+        "grade": 3,
+        "cls": "B",
+        "number": 1,
+        "jp": "神野 蒼斗",
+        "en": "Aoto KANNO",
+        "scheduledCrossOut": [
+          "tue"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "8be4cf8f-768b-474d-97a0-614e5c4bf783",
+        "grade": 3,
+        "cls": "B",
+        "number": 14,
+        "jp": "佐藤 理仁",
+        "en": "Rihito SATO",
+        "scheduledCrossOut": [
+          "mon",
+          "wed"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n水(Wed): アフタースクール / After School\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "67beee5f-73f4-4ba3-8063-60eac095a5f3",
+        "grade": 3,
+        "cls": "B",
+        "number": 7,
+        "jp": "鷲見 京一郎",
+        "en": "Kyoichiro SUMI",
+        "scheduledCrossOut": [
+          "wed"
+        ],
+        "permanentNote": "水(Wed): アフタースクール / After School\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "523faebb-3f03-45b8-bdf4-6fbc949c7ef2",
+        "grade": 3,
+        "cls": "A",
+        "number": 12,
+        "jp": "高原 愛椛",
+        "en": "Manaka TAKAHARA",
+        "scheduledCrossOut": [
+          "mon",
+          "wed"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n水(Wed): アフタースクール / After School\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "1064ef68-50eb-4ed4-90bc-a688c783e636",
+        "grade": 3,
+        "cls": "A",
+        "number": 19,
+        "jp": "馬塲 麦",
+        "en": "Mugi BABA",
+        "scheduledCrossOut": [
+          "tue"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "ada96566-e756-40a5-bf0c-727ab5d4f913",
+        "grade": 3,
+        "cls": "A",
+        "number": 15,
+        "jp": "孟 美希",
+        "en": "MENG Mei Xi",
+        "scheduledCrossOut": [],
+        "permanentNote": "岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "c3e4d8eb-47c2-463d-a845-6200edbbf99f",
+        "grade": 3,
+        "cls": "B",
+        "number": 20,
+        "jp": "森末 初奈",
+        "en": "Sona MORISUE",
+        "scheduledCrossOut": [
+          "wed"
+        ],
+        "permanentNote": "水(Wed): 自家用車 / Private Car\n月・火・金：妹尾 木：岡山 / Mon/Tue/Fri: Senoo / Thu: Okayama",
+        "homeTeam": null
+      },
+      {
+        "id": "ed0c575f-b092-4d13-81ce-79cfbd068524",
+        "grade": 3,
+        "cls": "A",
+        "number": 14,
+        "jp": "山中 麻由",
+        "en": "Mayu YAMANAKA",
+        "scheduledCrossOut": [
+          "tue",
+          "wed"
+        ],
+        "permanentNote": "火(Tue): その他(ISOEなど) / Others (ISOE, etc.)\n水(Wed): その他(ISOEなど) / Others (ISOE, etc.)\n岡山火・水：ISOE / Okayama / Tue・Wed: ISOE",
+        "homeTeam": null
+      }
+    ],
+    "orange": [
+      {
+        "id": "26a90498-9126-471b-9789-5e64d82c0ea4",
+        "grade": 1,
+        "cls": "A",
+        "number": 16,
+        "jp": "阿部 光希",
+        "en": "Mitsuki ABE",
+        "scheduledCrossOut": [
+          "tue",
+          "thu"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n木(Thu): アフタースクール / After School\n自家用車もしくは徒歩 / Private car or walk",
+        "homeTeam": null
+      },
+      {
+        "id": "e4f99d73-af75-48a4-a108-4fa6a5c2f2ff",
+        "grade": 1,
+        "cls": "A",
+        "number": 9,
+        "jp": "大塚 敬介",
+        "en": "Keisuke OTSUKA",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "thu"
+        ],
+        "permanentNote": "火(Tue): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n岡山 / Okayama Stn.",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "627da99a-3524-44c1-8945-fba4a16cf6aa",
+        "grade": 1,
+        "cls": "A",
+        "number": 30,
+        "jp": "木下 結月",
+        "en": "Yuzuki KINOSHITA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "499a688a-d72b-4129-84d1-df9b03202b80",
+        "grade": 1,
+        "cls": "A",
+        "number": 29,
+        "jp": "窪田 結月",
+        "en": "Yutsuki KUBOTA",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n水(Wed): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n金(Fri): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n登校：庭瀬下校：岡山 / Morning: Niwase / Afternoon: Okayama",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "43f8c6bc-9b17-4b3a-89ab-837a34523534",
+        "grade": 1,
+        "cls": "A",
+        "number": 28,
+        "jp": "小西 梅加",
+        "en": "Umeka KONISHI",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n岡山 / Okayama Stn.",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "ee197a37-e2f9-47a4-8959-65f822439085",
+        "grade": 1,
+        "cls": "A",
+        "number": 5,
+        "jp": "古山 靖",
+        "en": "Joe KOYAMA",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): スクールバス / School Bus\n火(Tue): スクールバス / School Bus\n水(Wed): スクールバス / School Bus\n金(Fri): スクールバス / School Bus",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "d30039f7-4f9b-486c-b706-d0e79ce360c1",
+        "grade": 1,
+        "cls": "A",
+        "number": 25,
+        "jp": "小山 太誠",
+        "en": "Taisei KOYAMA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "519534ae-206e-4c3d-80c8-3e1a6c7ab4a2",
+        "grade": 1,
+        "cls": "A",
+        "number": 26,
+        "jp": "須江 友俊",
+        "en": "Tomotaka SUE",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "a8db8ad0-5017-42fe-b0b8-33aed8900700",
+        "grade": 1,
+        "cls": "A",
+        "number": 18,
+        "jp": "戸取 にこ",
+        "en": "Niko TODORI",
+        "scheduledCrossOut": [
+          "tue",
+          "thu"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n木(Thu): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "8f73f2ca-7489-4f3e-99b9-43cc33287371",
+        "grade": 1,
+        "cls": "A",
+        "number": 23,
+        "jp": "松岡 咲希",
+        "en": "Saki MATSUOKA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "fcf12543-1efd-4e7d-9346-b517ff612e51",
+        "grade": 1,
+        "cls": "A",
+        "number": 21,
+        "jp": "松田 梨沙",
+        "en": "Risa MATSUDA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "5b4b75c7-7fe1-4164-bcdc-33aeba62107c",
+        "grade": 1,
+        "cls": "A",
+        "number": 11,
+        "jp": "山田 晃詩",
+        "en": "Kota YAMADA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "f01c1ca9-5786-4f39-a46f-5c71f680839d",
+        "grade": 1,
+        "cls": "A",
+        "number": 10,
+        "jp": "吉田 この花",
+        "en": "Konohana YOSHIDA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "e8de76e0-1599-4465-94de-899877358acf",
+        "grade": 1,
+        "cls": "B",
+        "number": 9,
+        "jp": "池田 海斗",
+        "en": "Kaito IKEDA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "0dd276aa-d48c-4894-85ee-226a57058a46",
+        "grade": 1,
+        "cls": "B",
+        "number": 26,
+        "jp": "石原 祥太朗",
+        "en": "Shotaro ISHIHARA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "66ff1937-9bba-416c-a7b1-ea4ea9277a01",
+        "grade": 1,
+        "cls": "B",
+        "number": 30,
+        "jp": "井尻 惟太",
+        "en": "Yuita IJIRI",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "f88ea1ac-c8f3-4653-9834-94806a69c981",
+        "grade": 1,
+        "cls": "B",
+        "number": 5,
+        "jp": "大片 歩",
+        "en": "Ayumu OKATA",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "47ed1bdc-5f25-443c-8260-239720caec62",
+        "grade": 1,
+        "cls": "B",
+        "number": 11,
+        "jp": "大山 詩葉",
+        "en": "Kotoha OYAMA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "9e209372-8ab4-46e9-8c5b-2644770e4e2f",
+        "grade": 1,
+        "cls": "B",
+        "number": 10,
+        "jp": "國廣 夏純",
+        "en": "Kasumi KUNIHIRO",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): 徒歩 / Walk\n水(Wed): 徒歩 / Walk\n木(Thu): 徒歩 / Walk\n金：自家用車もしくは徒歩 / Fri: Private car or walk",
+        "homeTeam": null
+      },
+      {
+        "id": "779d19fe-d34d-4f0d-ab9d-20282b7b4057",
+        "grade": 1,
+        "cls": "B",
+        "number": 18,
+        "jp": "河野 雷虎",
+        "en": "Raito KONO",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "14c4064a-fae6-415a-ab2f-f9074b2bc4d1",
+        "grade": 1,
+        "cls": "B",
+        "number": 19,
+        "jp": "小橋 麗維",
+        "en": "Rei KOBASHI",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "c32e05cd-74e9-46be-b672-ec771e7696d3",
+        "grade": 1,
+        "cls": "B",
+        "number": 17,
+        "jp": "小林 美玲",
+        "en": "Mirei KOBAYASHI",
+        "scheduledCrossOut": [
+          "mon",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 電車(山陽本線倉敷) / Train (Sanyo Line - Kurashiki)\n木(Thu): 電車(山陽本線倉敷) / Train (Sanyo Line - Kurashiki)\n金(Fri): 電車(山陽本線倉敷) / Train (Sanyo Line - Kurashiki)\n倉敷 / Kurashiki Stn.",
+        "homeTeam": "red"
+      },
+      {
+        "id": "49bc9018-0f7f-40a6-9e6c-7da54e0d199a",
+        "grade": 1,
+        "cls": "B",
+        "number": 15,
+        "jp": "二木 美有",
+        "en": "Mia NIKI",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "90e71936-0e67-4aa8-8f16-a917068045e4",
+        "grade": 1,
+        "cls": "B",
+        "number": 25,
+        "jp": "森田 せと夏",
+        "en": "Setoka MORITA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "216bc89e-5197-44a1-afe9-bc57db383f0c",
+        "grade": 1,
+        "cls": "B",
+        "number": 24,
+        "jp": "森田 律希",
+        "en": "Ritsuki MORITA",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): スクールバス / School Bus\n火(Tue): スクールバス / School Bus\n木(Thu): スクールバス / School Bus",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "cdd605e8-685e-41eb-ad46-a5cbbe782a71",
+        "grade": 1,
+        "cls": "B",
+        "number": 23,
+        "jp": "山下 琳愛",
+        "en": "Riria YAMASHITA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "02e188c9-7177-4257-a9d9-ed8a54f6c2d8",
+        "grade": 1,
+        "cls": "B",
+        "number": 16,
+        "jp": "吉永 美波",
+        "en": "Minami YOSHINAGA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "cc4cf5a8-d059-4ec6-b552-75641bf30936",
+        "grade": 1,
+        "cls": "B",
+        "number": 7,
+        "jp": "渡邉 晴稀",
+        "en": "Haruki WATANABE",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "399b6d74-f9eb-4687-b8be-3e96020a2bcc",
+        "grade": 2,
+        "cls": "B",
+        "number": 24,
+        "jp": "青井 聖",
+        "en": "Sei  Aoi",
+        "scheduledCrossOut": [],
+        "permanentNote": "駅迎え / Station pickup",
+        "homeTeam": null
+      },
+      {
+        "id": "cc349591-744e-4b76-9830-4ea43950a2de",
+        "grade": 2,
+        "cls": "A",
+        "number": 12,
+        "jp": "岩崎 幹大",
+        "en": "Kanta  Iwasaki",
+        "scheduledCrossOut": [
+          "tue",
+          "thu"
+        ],
+        "permanentNote": "火(Tue): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n木(Thu): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n岡山 / Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "b52864b9-2db2-4461-92d7-c2a2ca45a56f",
+        "grade": 2,
+        "cls": "B",
+        "number": 13,
+        "jp": "榎本 学敏",
+        "en": "Manato  Enomoto",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "5e681e06-1b8d-4290-a3ca-8cf492834535",
+        "grade": 2,
+        "cls": "A",
+        "number": 16,
+        "jp": "笠井 望愛",
+        "en": "Noa  Kasai",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n水(Wed): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n木(Thu): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n金(Fri): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n備中箕島（瀬戸大橋線乗り換え） / Bicchu-Minoshima Stn. (Seto-Ohashi Line transfer)",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "33100473-3137-46b7-95d3-18f435950d76",
+        "grade": 2,
+        "cls": "B",
+        "number": 3,
+        "jp": "小林 永茉",
+        "en": "Ema  Kobayashi",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n火(Tue): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n水(Wed): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n金(Fri): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n岡山からバス / Bus from Okayama",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "b2430ccf-712a-4e55-94ac-73ad6f744d82",
+        "grade": 2,
+        "cls": "B",
+        "number": 15,
+        "jp": "笹嶋 慶博",
+        "en": "Michihiro  Sasajima",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n水(Wed): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n木(Thu): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n金(Fri): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n岡山 / Okayama Stn.",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "e48090b3-beeb-498c-ac30-c6fe38929ea1",
+        "grade": 2,
+        "cls": "A",
+        "number": 17,
+        "jp": "清水 羚可",
+        "en": "Reika  Shimizu",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n木(Thu): スクールバス / School Bus\nスクールバス水・金不可火曜日アフター？ / School bus unavailable Wed/Fri, Tuesday After School?",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "718b6d8c-5410-443c-bb3b-8ec058c74f0a",
+        "grade": 2,
+        "cls": "B",
+        "number": 12,
+        "jp": "高島 凜",
+        "en": "Lin  Takashima",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "dc09136e-6418-4ddb-a5a7-f1b90bef13a3",
+        "grade": 2,
+        "cls": "B",
+        "number": 14,
+        "jp": "竹原 茉李",
+        "en": "Maryhanafiah  Takehara",
+        "scheduledCrossOut": [
+          "wed"
+        ],
+        "permanentNote": "水(Wed): スクールバス / School Bus",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "f28a3ecf-2b3e-4692-ae8c-2c922986ce05",
+        "grade": 2,
+        "cls": "A",
+        "number": 20,
+        "jp": "寺坂 理巧",
+        "en": "Riku  Terasaka",
+        "scheduledCrossOut": [
+          "wed"
+        ],
+        "permanentNote": "水(Wed): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "f489461f-6043-4268-9bf5-2158168bad2f",
+        "grade": 2,
+        "cls": "B",
+        "number": 21,
+        "jp": "牧原 さくら",
+        "en": "Sakura  Makihara",
+        "scheduledCrossOut": [
+          "mon",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): スクールバス / School Bus\n水(Wed): スクールバス / School Bus\n木(Thu): アフタースクール / After School\n金(Fri): スクールバス / School Bus",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "ce58a318-d0f2-472a-94e0-d5f44766d110",
+        "grade": 2,
+        "cls": "B",
+        "number": 29,
+        "jp": "吉村 櫂吾",
+        "en": "Tougo  Yoshimura",
+        "scheduledCrossOut": [
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "木(Thu): スクールバス / School Bus\n金(Fri): スクールバス / School Bus\n駅迎え / Station pickup",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "7d26e567-50ed-4a3c-80a2-266ab1fd8b36",
+        "grade": 2,
+        "cls": "B",
+        "number": 31,
+        "jp": "井上 和果奈",
+        "en": "Wakana  Inoue",
+        "scheduledCrossOut": [
+          "mon",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n金(Fri): アフタースクール / After School\n駅迎え / Station pickup",
+        "homeTeam": null
+      },
+      {
+        "id": "95a1330e-3c14-4602-bf4c-0a74810a8f6b",
+        "grade": 2,
+        "cls": "B",
+        "number": 19,
+        "jp": "岡堂 二瑚",
+        "en": "Niko  Okado",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "8686ca63-b7fa-4048-a6e0-38c6a7106e82",
+        "grade": 2,
+        "cls": "B",
+        "number": 2,
+        "jp": "佐々木 歩美",
+        "en": "Ayumi  Sasaki",
+        "scheduledCrossOut": [],
+        "permanentNote": "駅迎え / Station pickup",
+        "homeTeam": null
+      },
+      {
+        "id": "bd3d5f6d-eba3-4fb1-97f9-d994805844a9",
+        "grade": 2,
+        "cls": "A",
+        "number": 15,
+        "jp": "竹原 麻矢",
+        "en": "Mayahanafiah  Takehara",
+        "scheduledCrossOut": [
+          "wed"
+        ],
+        "permanentNote": "水(Wed): スクールバス / School Bus",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "e18c70b8-4b23-4325-bf6b-b8e611900546",
+        "grade": 2,
+        "cls": "B",
+        "number": 27,
+        "jp": "田所 翠十",
+        "en": "Suito  Tadokoro",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n火(Tue): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n木(Thu): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n金(Fri): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n岡山 木：登校時のみ木見 / Okayama / Thu: Kimi Stn. (morning only)",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "828c9db7-78e6-4494-afcd-e532aacc5aaf",
+        "grade": 2,
+        "cls": "A",
+        "number": 23,
+        "jp": "長見 さつき",
+        "en": "Satsuki  Nagami",
+        "scheduledCrossOut": [],
+        "permanentNote": "駅迎え / Station pickup",
+        "homeTeam": null
+      },
+      {
+        "id": "79b52d57-295d-496d-86d7-5b11984fdb63",
+        "grade": 2,
+        "cls": "A",
+        "number": 22,
+        "jp": "野上 紗楽",
+        "en": "Sara  Nogami",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "e592cd82-b7ae-48bf-9c1d-eb5af57f6feb",
+        "grade": 2,
+        "cls": "B",
+        "number": 16,
+        "jp": "濱 湊翔",
+        "en": "Minato  Hama",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "5360a43c-b8fb-4b12-957c-efb40d8200f1",
+        "grade": 2,
+        "cls": "B",
+        "number": 10,
+        "jp": "的場 琴",
+        "en": "Koto  Matoba",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n火(Tue): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n木(Thu): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n金(Fri): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n月・火：大元（瀬戸大橋線乗り換え）\n木・金：岡山 / Mon/Tue: Omoto (Seto-Ohashi Line transfer) / Thu/Fri: Okayama",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "da7858fa-1fba-4b26-86ff-34c3ad30181d",
+        "grade": 2,
+        "cls": "B",
+        "number": 30,
+        "jp": "渡邉 創",
+        "en": "Tsukuru  Watanabe",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "6a11415a-1c40-4e32-8dfe-2c1468ad5f51",
+        "grade": 3,
+        "cls": "B",
+        "number": 8,
+        "jp": "岡堂 芽以",
+        "en": "Mei OKADO",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "40fef39f-f961-494e-a6fc-15b6e6fa9581",
+        "grade": 3,
+        "cls": "B",
+        "number": 23,
+        "jp": "北村 大和",
+        "en": "Yamato KITAMURA",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): スクールバス / School Bus",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "6909f8a9-7300-4731-94cb-8f4dd8f59e19",
+        "grade": 3,
+        "cls": "B",
+        "number": 16,
+        "jp": "工藤 瑠璃子",
+        "en": "Ruriko KUDO",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "67d6dbc2-79b8-4e42-b4df-4122882cb8bd",
+        "grade": 3,
+        "cls": "A",
+        "number": 28,
+        "jp": "武田 透花",
+        "en": "Toka TAKEDA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "de67e1a0-a221-47b3-a1d9-ce9e23137e1b",
+        "grade": 3,
+        "cls": "B",
+        "number": 24,
+        "jp": "中野 宥",
+        "en": "Yu NAKANO",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "bcfd5203-ff54-4f60-9e77-3bcea601eb4c",
+        "grade": 3,
+        "cls": "B",
+        "number": 3,
+        "jp": "笹井 響",
+        "en": "Hibiki SASAI",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n火(Tue): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n水(Wed): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n金(Fri): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n上道 / Kamimichi Stn.",
+        "homeTeam": "blue"
+      },
+      {
+        "id": "e2b828d2-ac37-4ece-9f9f-6bbabdb4b0bd",
+        "grade": 3,
+        "cls": "A",
+        "number": 21,
+        "jp": "日笠 七奏",
+        "en": "Nanoka HIKASA",
+        "scheduledCrossOut": [
+          "tue"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "c6ac4f98-807f-4375-b2a6-09fca38d9cae",
+        "grade": 3,
+        "cls": "B",
+        "number": 22,
+        "jp": "久延 橙莉",
+        "en": "Touri HISANOBU",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "b6efe61b-3867-438a-a1bc-2788064a386f",
+        "grade": 3,
+        "cls": "B",
+        "number": 28,
+        "jp": "室伏 祐希",
+        "en": "Yuki MUROFUSHI",
+        "scheduledCrossOut": [
+          "mon",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n木(Thu): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n西大寺 火・水・金：駅迎え / Nishidaiji / Tue/Wed/Fri: Station pickup",
+        "homeTeam": "blue"
+      },
+      {
+        "id": "7ab8a8cf-a7e8-4f7b-8299-ac9821e2bd6a",
+        "grade": 3,
+        "cls": "A",
+        "number": 16,
+        "jp": "山﨑 瑞斗",
+        "en": "Mikuto YAMASAKI",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n水(Wed): アフタースクール / After School\n金(Fri): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n東岡山 月：駅迎え / Higashi-Okayama / Mon: Station pickup",
+        "homeTeam": "blue"
+      },
+      {
+        "id": "8baac401-32d7-422c-94e7-8c5276e4601a",
+        "grade": 3,
+        "cls": "B",
+        "number": 27,
+        "jp": "山田 唯翔",
+        "en": "Yuito YAMADA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "c0786668-f93e-41f5-9335-2d5c9547319d",
+        "grade": 3,
+        "cls": "A",
+        "number": 22,
+        "jp": "𠮷田 成近",
+        "en": "Narichika YOSHIDA",
+        "scheduledCrossOut": [
+          "thu"
+        ],
+        "permanentNote": "木(Thu): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "e0221bc1-8a57-46a7-afd9-aef0b1f4fa3b",
+        "grade": 3,
+        "cls": "A",
+        "number": 26,
+        "jp": "渡邉 壮晴",
+        "en": "Sosei WATANABE",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n水～金：駅迎え / Wed–Fri: Station pickup",
+        "homeTeam": null
+      },
+      {
+        "id": "bd7323a8-651c-40e5-950a-d2a148f640a6",
+        "grade": 3,
+        "cls": "A",
+        "number": 4,
+        "jp": "遠藤 綾人",
+        "en": "Ayato ENDO",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n水(Wed): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n木(Thu): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n金(Fri): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n高島 / Takashima Stn.",
+        "homeTeam": "blue"
+      },
+      {
+        "id": "c1a79616-48e2-465c-9f1f-8879d05b0e03",
+        "grade": 3,
+        "cls": "A",
+        "number": 29,
+        "jp": "大野 由翔",
+        "en": "Yuito ONO",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n岡山駅迎え / Okayama Station pickup",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "f727bc09-09f6-4741-b7b5-e4d7b49b647a",
+        "grade": 3,
+        "cls": "B",
+        "number": 21,
+        "jp": "大山 朋栞",
+        "en": "Tomoka OHYAMA",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): 徒歩 / Walk",
+        "homeTeam": null
+      },
+      {
+        "id": "fb9f14f9-19da-430d-9459-9c6fb5d88235",
+        "grade": 3,
+        "cls": "A",
+        "number": 7,
+        "jp": "香川 陽志",
+        "en": "Harushi KAGAWA",
+        "scheduledCrossOut": [
+          "tue"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "17ffe35d-20d4-45b5-85f4-ac07e5aa4f68",
+        "grade": 3,
+        "cls": "B",
+        "number": 13,
+        "jp": "河野 蘭",
+        "en": "Ran KONO",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "8f61eebc-022e-4972-ae8f-3cad17e6dc49",
+        "grade": 3,
+        "cls": "A",
+        "number": 9,
+        "jp": "土井 琥晴",
+        "en": "Koharu DOI",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "1f3590c5-c2df-4e9a-82f5-fd174bd3854b",
+        "grade": 3,
+        "cls": "B",
+        "number": 4,
+        "jp": "中本 佳歩",
+        "en": "Kaho NAKAMOTO",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "daeb53eb-5fd6-4c17-851a-3981aab6d1ce",
+        "grade": 3,
+        "cls": "A",
+        "number": 20,
+        "jp": "馬場 菜乃葉",
+        "en": "Nanoha BABA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "24444669-ce23-4644-bc89-4869efe31246",
+        "grade": 3,
+        "cls": "B",
+        "number": 18,
+        "jp": "原 咲來",
+        "en": "Sakura HARA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "739cec8f-7605-4d63-8d47-9b0b5d58ea57",
+        "grade": 3,
+        "cls": "A",
+        "number": 23,
+        "jp": "人見 咲良",
+        "en": "Sara HITOMI",
+        "scheduledCrossOut": [
+          "tue",
+          "thu"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n木(Thu): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "16e1fbb7-b374-425d-93dc-ef2ca44cd1df",
+        "grade": 3,
+        "cls": "A",
+        "number": 18,
+        "jp": "松尾 百笑",
+        "en": "Moe MATSUO",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "43bda67e-7392-4899-968b-8be3875b284b",
+        "grade": 3,
+        "cls": "A",
+        "number": 1,
+        "jp": "松田 燈",
+        "en": "Akari MATSUDA",
+        "scheduledCrossOut": [
+          "wed"
+        ],
+        "permanentNote": "水(Wed): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "c1c35fb2-1c0c-42b1-baa1-9e3640ba178e",
+        "grade": 3,
+        "cls": "B",
+        "number": 29,
+        "jp": "松田 侑大",
+        "en": "Yuta MATSUDA",
+        "scheduledCrossOut": [
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "水(Wed): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "3d3f2a20-c178-463f-b7cf-3771e814b010",
+        "grade": 3,
+        "cls": "B",
+        "number": 20,
+        "jp": "森末 初奈",
+        "en": "Sona MORISUE",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n火(Tue): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n木(Thu): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n金(Fri): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n月・火・金：妹尾 木：岡山 / Mon/Tue/Fri: Senoo / Thu: Okayama",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "5cbb107d-7be8-4d9b-add0-f751c04c1bb1",
+        "grade": 3,
+        "cls": "B",
+        "number": 2,
+        "jp": "湯淺 朝貴",
+        "en": "Asaki YUASA",
+        "scheduledCrossOut": [
+          "mon",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n金(Fri): 電車(山陽本線・赤穂線) / Train (Sanyo / Ako Line)\n登校：東岡山 下校：大多羅\n火：駅迎え / Morning: Higashi-Okayama / Afternoon: Otara / Tue: Station pickup",
+        "homeTeam": "blue"
+      }
+    ],
+    "green": [
+      {
+        "id": "d1b5e3b0-d924-47ab-b21e-874f169b4d42",
+        "grade": 1,
+        "cls": "A",
+        "number": 19,
+        "jp": "香川 莉愛",
+        "en": "Ria KAGAWA",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "2e62d132-138d-47a2-892e-ec068e1271ea",
+        "grade": 1,
+        "cls": "A",
+        "number": 24,
+        "jp": "橋詰 紗",
+        "en": "Suzu HASHIZUME",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "5aa3a32c-05db-440d-8d5b-acd170be818b",
+        "grade": 1,
+        "cls": "A",
+        "number": 17,
+        "jp": "森延 寧々",
+        "en": "Nene MORINOBU",
+        "scheduledCrossOut": [
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "水(Wed): スクールバス / School Bus\n木(Thu): アフタースクール / After School\n金(Fri): スクールバス / School Bus",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "9604e2d5-fed6-4ba8-b4d9-331ad58bfa98",
+        "grade": 1,
+        "cls": "B",
+        "number": 29,
+        "jp": "粕山 結依子",
+        "en": "Yueko KASUYAMA",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): スクールバス / School Bus\n火(Tue): スクールバス / School Bus\n水(Wed): スクールバス / School Bus\n金(Fri): スクールバス / School Bus",
+        "homeTeam": "purple"
+      },
+      {
+        "id": "89200fe9-85fc-47a1-9d90-e7ae929fccc5",
+        "grade": 1,
+        "cls": "B",
+        "number": 10,
+        "jp": "國廣 夏純",
+        "en": "Kasumi KUNIHIRO",
+        "scheduledCrossOut": [
+          "mon",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n金(Fri): 自家用車 / Private Car\n金：自家用車もしくは徒歩 / Fri: Private car or walk",
+        "homeTeam": "orange"
+      },
+      {
+        "id": "7890f321-777e-4ae5-9891-ed91d71c892c",
+        "grade": 2,
+        "cls": "A",
+        "number": 6,
+        "jp": "浅野 風佳",
+        "en": "Fuka  Asano",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "8ebe9da4-ff92-4d30-b3d9-1cb7545dceb6",
+        "grade": 2,
+        "cls": "A",
+        "number": 7,
+        "jp": "守田 陽人",
+        "en": "Haruto  Morita",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "7539af28-633b-4d8f-8036-ad10e02cd5b6",
+        "grade": 2,
+        "cls": "A",
+        "number": 14,
+        "jp": "杉 鋼志",
+        "en": "Koushi  Sugi",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "d159b2ae-12dc-40ac-b47c-1b0f6cb670df",
+        "grade": 2,
+        "cls": "B",
+        "number": 5,
+        "jp": "森 晴陽",
+        "en": "Haruhi  Mori",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "293b11b6-6263-4e60-81bd-c9697031c01f",
+        "grade": 3,
+        "cls": "A",
+        "number": 17,
+        "jp": "大渕 美月",
+        "en": "Mizuki OBUCHI",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "b7149c8e-3241-4c5f-993c-a8b9735656ae",
+        "grade": 3,
+        "cls": "A",
+        "number": 30,
+        "jp": "平田 悠真",
+        "en": "Yuma HIRATA",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "f3051cb4-3c4f-44d4-af05-fa3e6fe0be71",
+        "grade": 3,
+        "cls": "A",
+        "number": 5,
+        "jp": "室谷 知里",
+        "en": "Chisato MUROTANI",
+        "scheduledCrossOut": [],
+        "permanentNote": "",
+        "homeTeam": null
+      },
+      {
+        "id": "55ac269e-a830-428d-8ff4-5d2dd8c3e452",
+        "grade": 3,
+        "cls": "B",
+        "number": 21,
+        "jp": "大山 朋栞",
+        "en": "Tomoka OHYAMA",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): 自家用車 / Private Car\n水(Wed): 自家用車 / Private Car\n木(Thu): 自家用車 / Private Car\n金(Fri): 自家用車 / Private Car",
+        "homeTeam": "orange"
+      },
+      {
+        "id": "7eec82e1-c967-44b8-a013-c442d5b20be3",
+        "grade": 3,
+        "cls": "B",
+        "number": 9,
+        "jp": "谷口 未季",
+        "en": "Miki TANIGUCHI",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n木(Thu): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "e8d57fa8-f57c-49aa-bf5b-aabb226eee34",
+        "grade": 3,
+        "cls": "A",
+        "number": 2,
+        "jp": "難波 蒼",
+        "en": "Aoi NAMBA",
+        "scheduledCrossOut": [
+          "tue",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n金(Fri): アフタースクール / After School",
+        "homeTeam": null
+      },
+      {
+        "id": "3bcd1adf-1de8-4d7c-a40e-b03b3063ba1a",
+        "grade": 3,
+        "cls": "B",
+        "number": 10,
+        "jp": "松ノ谷 美月",
+        "en": "Mitsuki MATSUNOTANI",
+        "scheduledCrossOut": [
+          "wed",
+          "thu"
+        ],
+        "permanentNote": "水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School",
+        "homeTeam": null
+      }
+    ],
+    "red": [
+      {
+        "id": "330e415a-3600-41bf-9d96-4033db0aaad9",
+        "grade": 1,
+        "cls": "A",
+        "number": 4,
+        "jp": "景山 日加李",
+        "en": "Hikari KAGEYAMA",
+        "scheduledCrossOut": [],
+        "permanentNote": "北長瀬 / Kita-Nagase Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "f750e700-913b-4812-ba74-9d02163ce056",
+        "grade": 1,
+        "cls": "A",
+        "number": 20,
+        "jp": "谷川 凛",
+        "en": "Rin  TANIGAWA",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School\n登校：北長瀬 / Morning: Kita-Nagase",
+        "homeTeam": null
+      },
+      {
+        "id": "3ba4e5c7-bb90-44d1-b2ba-c6d52aed86e7",
+        "grade": 1,
+        "cls": "A",
+        "number": 7,
+        "jp": "辻 歓太",
+        "en": "Kanta TSUJI",
+        "scheduledCrossOut": [
+          "mon",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n木(Thu): アフタースクール / After School\n北長瀬 / Kita-Nagase Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "53faed42-2242-4255-adcc-09a77187e867",
+        "grade": 1,
+        "cls": "A",
+        "number": 6,
+        "jp": "福田 楷仁",
+        "en": "Kaito FUKUDA",
+        "scheduledCrossOut": [],
+        "permanentNote": "登校：中庄 下校：倉敷 / Morning: Nakasho / Afternoon: Kurashiki",
+        "homeTeam": null
+      },
+      {
+        "id": "eee4b36d-f576-4dd2-b87c-652b8196764e",
+        "grade": 1,
+        "cls": "B",
+        "number": 17,
+        "jp": "小林 美玲",
+        "en": "Mirei KOBAYASHI",
+        "scheduledCrossOut": [
+          "tue",
+          "wed"
+        ],
+        "permanentNote": "火(Tue): 自家用車 / Private Car\n水(Wed): 自家用車 / Private Car\n倉敷 / Kurashiki Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "b4a22b9c-b163-4994-8634-8799a8783625",
+        "grade": 1,
+        "cls": "B",
+        "number": 2,
+        "jp": "髙山 愛莉",
+        "en": "Airi TAKAYAMA",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n火(Tue): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n水(Wed): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n木(Thu): 電車(山陽本線岡山) / Train (Sanyo Line - Okayama)\n月～木：茶屋町 金：北長瀬 / Mon–Thu: Chayamachi / Fri: Kita-Nagase",
+        "homeTeam": "yellow"
+      },
+      {
+        "id": "f450d31f-3149-407b-b909-bdec85e40b07",
+        "grade": 1,
+        "cls": "B",
+        "number": 28,
+        "jp": "谷口 陽涼",
+        "en": "Yosuke TANIGUCHI",
+        "scheduledCrossOut": [],
+        "permanentNote": "西阿知 / Nishi-Achi Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "56dee4e5-405a-4d47-b178-7d1a7c9dddae",
+        "grade": 1,
+        "cls": "B",
+        "number": 22,
+        "jp": "丸濵 輪太郎",
+        "en": "Rintaro MARUHAMA",
+        "scheduledCrossOut": [],
+        "permanentNote": "西阿知 / Nishi-Achi Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "0342ba1a-4ed7-4187-b13d-97feead25b8f",
+        "grade": 1,
+        "cls": "B",
+        "number": 3,
+        "jp": "向井 碧",
+        "en": "Ao MUKAI",
+        "scheduledCrossOut": [],
+        "permanentNote": "北長瀬 / Kita-Nagase Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "52b4184e-927b-4231-b633-dca93aecb9ef",
+        "grade": 1,
+        "cls": "B",
+        "number": 6,
+        "jp": "八十川 永菜",
+        "en": "Ena YASOKAWA",
+        "scheduledCrossOut": [],
+        "permanentNote": "倉敷 / Kurashiki Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "0d612497-8eb0-4e87-aa16-ca323b099ae1",
+        "grade": 2,
+        "cls": "A",
+        "number": 5,
+        "jp": "浅尾 英汰",
+        "en": "Eita  Asao",
+        "scheduledCrossOut": [
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School\n北長瀬 / Kita-Nagase Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "d6b9d5a3-5df3-4fd6-a74d-9e1e0a4b5520",
+        "grade": 2,
+        "cls": "B",
+        "number": 11,
+        "jp": "飯田 くるみ",
+        "en": "Kurumi  Iida",
+        "scheduledCrossOut": [],
+        "permanentNote": "中庄 / Nakasho Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "2608e653-f6ae-4e92-b95b-46a24e878481",
+        "grade": 2,
+        "cls": "A",
+        "number": 30,
+        "jp": "石井 優莉子",
+        "en": "Yuriko  Ishii",
+        "scheduledCrossOut": [],
+        "permanentNote": "倉敷 / Kurashiki Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "5ed64e70-cbbd-4e6e-b452-b31c0fdb9ad1",
+        "grade": 2,
+        "cls": "B",
+        "number": 1,
+        "jp": "宮木 葵央",
+        "en": "Ao  Miyaki",
+        "scheduledCrossOut": [
+          "thu"
+        ],
+        "permanentNote": "木(Thu): アフタースクール / After School\n北長瀬 / Kita-Nagase Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "ba40c0ff-77e2-406e-a59b-0891126d4499",
+        "grade": 2,
+        "cls": "A",
+        "number": 13,
+        "jp": "山口 啓太",
+        "en": "Keita Yamaguchi",
+        "scheduledCrossOut": [],
+        "permanentNote": "北長瀬 / Kita-Nagase Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "c9e7d2b6-6322-4ed1-bb53-65d521078cc5",
+        "grade": 2,
+        "cls": "B",
+        "number": 22,
+        "jp": "小池 佐奈",
+        "en": "Sana  Koike",
+        "scheduledCrossOut": [],
+        "permanentNote": "中庄 / Nakasho Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "71debb33-9adb-4cdc-b68e-0ec367e3034c",
+        "grade": 2,
+        "cls": "A",
+        "number": 24,
+        "jp": "西尾 尚一郎",
+        "en": "Shoichiro  Nishio",
+        "scheduledCrossOut": [
+          "wed"
+        ],
+        "permanentNote": "水(Wed): アフタースクール / After School\n北長瀬 / Kita-Nagase Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "f3dbbdb2-fc08-4837-a49c-80b5168e13fd",
+        "grade": 3,
+        "cls": "B",
+        "number": 15,
+        "jp": "上杉 りさ",
+        "en": "Risa UESUGI",
+        "scheduledCrossOut": [],
+        "permanentNote": "北長瀬 / Kita-Nagase Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "6c84c4d4-913e-45c9-b45f-980538efe450",
+        "grade": 3,
+        "cls": "B",
+        "number": 26,
+        "jp": "河内 優歩",
+        "en": "Yuho KAWACHI",
+        "scheduledCrossOut": [],
+        "permanentNote": "新倉敷 / Shin-Kurashiki Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "1def23c4-3fa3-46af-9ccc-a85a2462c518",
+        "grade": 3,
+        "cls": "A",
+        "number": 24,
+        "jp": "四宮 彩",
+        "en": "Sara SHINOMIYA",
+        "scheduledCrossOut": [],
+        "permanentNote": "中庄 / Nakasho Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "4eb7c289-38b8-439f-bff1-d3a4df1698c6",
+        "grade": 3,
+        "cls": "B",
+        "number": 17,
+        "jp": "中田 隆斗",
+        "en": "Ryuto NAKADA",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): その他(ISOEなど) / Others (ISOE, etc.)\n水(Wed): その他(ISOEなど) / Others (ISOE, etc.)\n木(Thu): スクールバス / School Bus\n金(Fri): アフタースクール / After School\n倉敷 火・水：ISOE / Kurashiki / Tue・Wed: ISOE",
+        "homeTeam": null
+      },
+      {
+        "id": "bb352f4c-0d18-43e0-9afd-1954b1c1dc56",
+        "grade": 3,
+        "cls": "A",
+        "number": 13,
+        "jp": "森 眞梨奈",
+        "en": "Marina MORI",
+        "scheduledCrossOut": [],
+        "permanentNote": "登校 岡山\n下校 月～水：中庄木・金：倉敷 / Morning: Okayama / Afternoon Mon–Wed: Nakasho / Thu/Fri: Kurashiki",
+        "homeTeam": null
+      },
+      {
+        "id": "06c97123-47f6-47fb-8982-d7d4fcbd1cfd",
+        "grade": 3,
+        "cls": "A",
+        "number": 25,
+        "jp": "八十川新太",
+        "en": "Shinta YASOGAWA",
+        "scheduledCrossOut": [],
+        "permanentNote": "倉敷 / Kurashiki Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "78fa032f-ca7b-4ccc-8ef9-03e427dcb475",
+        "grade": 3,
+        "cls": "A",
+        "number": 3,
+        "jp": "山本 葵海",
+        "en": "Aoi YAMAMOTO",
+        "scheduledCrossOut": [],
+        "permanentNote": "倉敷 / Kurashiki Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "953450de-a3ba-4679-bfda-2cca54eebf63",
+        "grade": 3,
+        "cls": "A",
+        "number": 27,
+        "jp": "景山 太陽",
+        "en": "Taiyo KAGEYAMA",
+        "scheduledCrossOut": [],
+        "permanentNote": "北長瀬 / Kita-Nagase Stn.",
+        "homeTeam": null
+      }
+    ],
+    "blue": [
+      {
+        "id": "d508008e-34c9-40ab-bf15-154fd46a6a66",
+        "grade": 1,
+        "cls": "B",
+        "number": 8,
+        "jp": "中島 維都",
+        "en": "Ito NAKASHIMA",
+        "scheduledCrossOut": [],
+        "permanentNote": "邑久 / Oku Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "4f0e8106-7174-4ff0-9a16-efff42413370",
+        "grade": 2,
+        "cls": "A",
+        "number": 4,
+        "jp": "重康 杏",
+        "en": "Ann  Shigeyasu",
+        "scheduledCrossOut": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "permanentNote": "月(Mon): アフタースクール / After School\n火(Tue): アフタースクール / After School\n水(Wed): アフタースクール / After School\n木(Thu): アフタースクール / After School\n金(Fri): アフタースクール / After School\n東岡山 / Higashi-Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "9e9570bf-a4ae-4370-910c-715465e1b812",
+        "grade": 2,
+        "cls": "B",
+        "number": 8,
+        "jp": "藤田 糸",
+        "en": "Ito  Fujita",
+        "scheduledCrossOut": [],
+        "permanentNote": "東岡山 / Higashi-Okayama Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "08cb418d-cbb0-4a27-aca5-7d414f226109",
+        "grade": 2,
+        "cls": "B",
+        "number": 9,
+        "jp": "武 佳億",
+        "en": "Jai  Bu",
+        "scheduledCrossOut": [],
+        "permanentNote": "大多羅 / Otara Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "a1da9383-bc0a-493b-a0ee-ab67971ecaa0",
+        "grade": 2,
+        "cls": "A",
+        "number": 19,
+        "jp": "新井 莉子",
+        "en": "Riko  Arai",
+        "scheduledCrossOut": [],
+        "permanentNote": "大多羅 / Otara Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "d09563e5-f193-489b-b407-607a4793b6fe",
+        "grade": 2,
+        "cls": "B",
+        "number": 20,
+        "jp": "磯島 璃音菜",
+        "en": "Riona  Isoshima",
+        "scheduledCrossOut": [
+          "tue"
+        ],
+        "permanentNote": "火(Tue): アフタースクール / After School\n高島 / Takashima Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "acc7431a-4170-4eeb-a220-db33cbfe9262",
+        "grade": 3,
+        "cls": "A",
+        "number": 10,
+        "jp": "佐藤 亘志",
+        "en": "Koshi SATO",
+        "scheduledCrossOut": [],
+        "permanentNote": "瀬戸 / Seto Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "a999062c-f7cf-4ffd-af5a-7c9c6bdc9293",
+        "grade": 3,
+        "cls": "B",
+        "number": 3,
+        "jp": "笹井 響",
+        "en": "Hibiki SASAI",
+        "scheduledCrossOut": [
+          "thu"
+        ],
+        "permanentNote": "木(Thu): 自家用車 / Private Car\n上道 / Kamimichi Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "689c69ba-d517-4ccb-9c43-fb46ac0c5346",
+        "grade": 3,
+        "cls": "B",
+        "number": 28,
+        "jp": "室伏 祐希",
+        "en": "Yuki MUROFUSHI",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "fri"
+        ],
+        "permanentNote": "火(Tue): 自家用車 / Private Car\n水(Wed): 自家用車 / Private Car\n金(Fri): 自家用車 / Private Car\n西大寺 火・水・金：駅迎え / Nishidaiji / Tue/Wed/Fri: Station pickup",
+        "homeTeam": null
+      },
+      {
+        "id": "cbdc30cf-1633-48ef-a4b9-1d367157ffc5",
+        "grade": 3,
+        "cls": "A",
+        "number": 16,
+        "jp": "山﨑 瑞斗",
+        "en": "Mikuto YAMASAKI",
+        "scheduledCrossOut": [
+          "mon",
+          "wed",
+          "thu"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n水(Wed): アフタースクール / After School\n木(Thu): 自家用車 / Private Car\n東岡山 月：駅迎え / Higashi-Okayama / Mon: Station pickup",
+        "homeTeam": null
+      },
+      {
+        "id": "c8741c41-3115-44d3-b37b-1b2b5fdd7c2c",
+        "grade": 3,
+        "cls": "A",
+        "number": 4,
+        "jp": "遠藤 綾人",
+        "en": "Ayato ENDO",
+        "scheduledCrossOut": [
+          "mon"
+        ],
+        "permanentNote": "月(Mon): 自家用車 / Private Car\n高島 / Takashima Stn.",
+        "homeTeam": null
+      },
+      {
+        "id": "7c9f1c8e-51e6-465e-a220-3a9910466d87",
+        "grade": 3,
+        "cls": "B",
+        "number": 2,
+        "jp": "湯淺 朝貴",
+        "en": "Asaki YUASA",
+        "scheduledCrossOut": [
+          "tue",
+          "wed",
+          "thu"
+        ],
+        "permanentNote": "火(Tue): 自家用車 / Private Car\n水(Wed): 自家用車 / Private Car\n木(Thu): 自家用車 / Private Car\n登校：東岡山 下校：大多羅\n火：駅迎え / Morning: Higashi-Okayama / Afternoon: Otara / Tue: Station pickup",
+        "homeTeam": null
+      }
+    ]
+  }
+}
